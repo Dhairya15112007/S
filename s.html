@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Positioning</title>
+
+<style>
+
+.container{
+    width:300px;
+    height:200px;
+    border:2px solid black;
+    position:relative;
+}
+
+.relativeBox{
+    width:100px;
+    height:100px;
+    background-color:lightblue;
+    position:relative;
+    top:20px;
+    left:20px;
+}
+
+.absoluteBox{
+    width:100px;
+    height:100px;
+    background-color:orange;
+    position:absolute;
+    top:30px;
+    left:60px;
+    z-index:2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>CSS Positioning Example</h2>
+
+<div class="container">
+
+<div class="relativeBox">Relative</div>
+
+<div class="absoluteBox">Absolute</div>
+
+</div>
+
+</body>
+</html>
